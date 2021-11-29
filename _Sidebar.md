@@ -6,4 +6,4 @@ Menu lateral
 
 [Horarios](Horarios)
 
-[Test Markdown](Repositorio de prueba)
+[Test Markdown](Home)
