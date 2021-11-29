@@ -43,7 +43,7 @@ Un comsndo muy utilizado es: ``npm install``.  Lo usaremos a menudo.
 
 
 |Día|Examen|
-|:---|---:|
+|:---|:---:|
 |Negrita|**ECMA**|
 |Cursiva|*edes*|
 |Tachado|BBDD|
